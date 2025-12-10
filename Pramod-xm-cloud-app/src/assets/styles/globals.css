@@ -1,0 +1,343 @@
+@import 'tailwindcss';
+@import './tokens.css';
+
+/* ============================================================================
+   FONT FACE DECLARATIONS
+   ============================================================================
+   Source: /public/assets/fonts/
+   Suisse Intl font family with multiple weights
+   All weights use the same font-family name for proper Tailwind integration
+   ============================================================================ */
+
+/* Light - 300 */
+@font-face {
+  font-family: 'Suisse Intl';
+  src: url('/assets/fonts/suisseIntl-light.woff') format('woff');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Regular - 400 */
+@font-face {
+  font-family: 'Suisse Intl';
+  src: url('/assets/fonts/suisseIntl-regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Medium - 500 */
+@font-face {
+  font-family: 'Suisse Intl';
+  src: url('/assets/fonts/suisseIntl-medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Semibold - 600 */
+@font-face {
+  font-family: 'Suisse Intl';
+  src: url('/assets/fonts/suisseIntl-semibold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Bold - 700 */
+@font-face {
+  font-family: 'Suisse Intl';
+  src: url('/assets/fonts/suisseIntl-bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border-default);
+  }
+
+  html {
+    overflow-x: hidden;
+    font-family: 'Suisse Intl', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    font-family: 'Suisse Intl', system-ui, -apple-system, sans-serif;
+    font-weight: 400;
+    /* Regular by default */
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Suisse Intl', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: var(--color-background, #F5E600);
+    color: var(--color-foreground, #121212);
+    font-feature-settings:
+      'rlig' 1,
+      'calt' 1;
+    overflow-x: hidden;
+  }
+}
+
+/* ============================================================================
+   HEADING UTILITY CLASSES
+   ============================================================================
+   Single-class heading styles with responsive font sizes
+   Based on CWS Workwear design system
+   Usage: <h1 className="font-heading-h1">Title</h1>
+   ============================================================================ */
+
+@layer utilities {
+
+  /* H1 - 32px mobile, 44px tablet, 58px desktop, 75px xl */
+  .font-heading-h1 {
+    font-family: 'suisse_intlbold', 'Suisse Intl', 'Helvetica Neue', Arial, sans-serif;
+    font-size: 2rem;
+    /* 32px */
+    line-height: 2.375rem;
+    /* 38px */
+    font-weight: 700;
+  }
+
+  @media (min-width: 1024px) {
+    .font-heading-h1 {
+      font-size: 2.75rem;
+      /* 44px */
+      line-height: 3rem;
+      /* 48px */
+    }
+  }
+
+  @media (min-width: 1280px) {
+    .font-heading-h1 {
+      font-size: 3.625rem;
+      /* 58px */
+      line-height: 4rem;
+      /* 64px */
+    }
+  }
+
+  @media (min-width: 1920px) {
+    .font-heading-h1 {
+      font-size: 4.6875rem;
+      /* 75px */
+      line-height: 5.3125rem;
+      /* 85px */
+    }
+  }
+
+  /* H2 - 30px mobile, 36px tablet, 48px desktop */
+  .font-heading-h2 {
+    font-family: 'suisse_intlbold', 'Suisse Intl', 'Helvetica Neue', Arial, sans-serif;
+    font-size: 1.875rem;
+    /* 30px */
+    line-height: 2.25rem;
+    /* 36px */
+    margin-bottom: 1rem;
+    /* 16px */
+    font-weight: 700;
+  }
+
+
+
+  @media (min-width: 1024px) {
+    .font-heading-h2 {
+      font-size: 2.5rem;
+      /* 40px */
+      line-height: 3rem;
+      /* 48px */
+      margin-bottom: 1rem;
+      /* 16px */
+    }
+  }
+
+  /* H3 - 24px mobile, 28px tablet, 32px desktop */
+  .font-heading-h3 {
+    font-family: 'suisse_intlbold', 'Suisse Intl', 'Helvetica Neue', Arial, sans-serif;
+    font-size: 1.5rem;
+    /* 24px */
+    line-height: 2rem;
+    /* 32px */
+    margin-bottom: 1rem;
+    /* 16px */
+    font-weight: 700;
+  }
+
+  @media (min-width: 768px) {
+    .font-heading-h3 {
+      font-size: 1.75rem;
+      /* 28px */
+      line-height: 2.25rem;
+      /* 36px */
+      margin-bottom: 1rem;
+      /* 16px */
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .font-heading-h3 {
+      font-size: 2rem;
+      /* 32px */
+      line-height: 2.5rem;
+      /* 40px */
+      margin-bottom: 1rem;
+      /* 16px */
+    }
+  }
+
+  /* H4 - 20px mobile, 24px tablet, 30px desktop */
+  .font-heading-h4 {
+    font-family: 'suisse_intlbold', 'Suisse Intl', 'Helvetica Neue', Arial, sans-serif;
+    font-size: 1.65rem;
+    /* 26px */
+    line-height: 1.75rem;
+    font-weight: 700;
+  }
+
+
+
+  @media (min-width: 1024px) {
+    .font-heading-h4 {
+      font-size: 1.875rem;
+      /* 30px */
+      line-height: 2.25rem;
+    }
+  }
+
+  /* H5 - 18px mobile, 20px tablet, 24px desktop */
+  .font-heading-h5 {
+    font-family: 'suisse_intlbold', 'Suisse Intl', 'Helvetica Neue', Arial, sans-serif;
+    font-size: 1.5625rem;
+    /* 25px */
+    line-height: 2rem;
+
+  }
+
+
+
+  @media (min-width: 1024px) {
+    .font-heading-h5 {
+      font-size: 1.75rem;
+      /* 24px */
+      line-height: 2rem;
+    }
+  }
+
+  /* H6 - 16px mobile, 18px tablet, 20px desktop */
+  .font-heading-h6 {
+    font-family: 'suisse_intlbold', 'Suisse Intl', 'Helvetica Neue', Arial, sans-serif;
+    font-size: 1rem;
+    /* 16px */
+    line-height: 1.5rem;
+    font-weight: 700;
+  }
+
+  @media (min-width: 768px) {
+    .font-heading-h6 {
+      font-size: 1.125rem;
+      /* 18px */
+      line-height: 1.75rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .font-heading-h6 {
+      font-size: 1.25rem;
+      /* 20px */
+      line-height: 1.75rem;
+    }
+  }
+}
+
+@config '../tailwind.config.cjs';
+
+@utility text-box-trim-start {
+  text-box-trim: trim-start;
+}
+
+@utility text-box-trim-end {
+  text-box-trim: trim-end;
+}
+
+@utility text-box-trim-both {
+  text-box-trim: trim-both;
+}
+
+@utility text-box-edge-asc-desc {
+  text-box-edge: text text;
+}
+
+@utility text-box-edge-asc-baseline {
+  text-box-edge: text alphabetic;
+}
+
+@utility text-box-edge-cap-baseline {
+  text-box-edge: cap alphabetic;
+}
+
+@utility position-left {
+  text-align: start;
+}
+
+@utility position-center {
+  text-align: center;
+}
+
+@utility position-right {
+  text-align: end;
+}
+
+@utility indent-top {
+  margin-top: 2rem;
+}
+
+@utility indent-bottom {
+  margin-bottom: 2rem;
+}
+
+@utility indent {
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+@utility wrap-break-word {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  word-break: break-word;
+}
+
+@media (min-width: 768px) {
+  .indent-top {
+    margin-top: 4rem;
+  }
+
+  .indent-bottom {
+    margin-bottom: 4rem;
+  }
+
+  .indent {
+    padding-left: 4rem;
+    padding-right: 4rem;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}

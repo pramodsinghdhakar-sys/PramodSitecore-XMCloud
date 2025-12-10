@@ -1,0 +1,41 @@
+
+> cws-xm-cloud-app@1.0.0 story:build
+> cross-env NODE_OPTIONS=--no-warnings storybook build
+
+[1m@storybook/core v8.6.14
+[22m
+info => Cleaning outputDir: [36mstorybook-static[39m
+[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m
+info => Loading presets
+info => Building manager..
+info => Manager built ([38;2;181;126;229m420 ms[39m)
+info => Building preview..
+WARN No story files found for the specified pattern: [34msrc\components_codex\**\*.stories.@(ts|tsx)[39m
+WARN No story files found for the specified pattern: [34msrc\components_claude\**\*.stories.@(ts|tsx)[39m
+info Using tsconfig paths for react-docgen
+[36mvite v5.4.21 [32mbuilding for production...[36m[39m
+transforming...
+src/providers/AppProviders.tsx (1:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+src/providers/AppProviders.tsx (1:0): Module level directives cause errors when bundled, "use client" in "src/providers/AppProviders.tsx" was ignored.
+node_modules/next-themes/dist/index.mjs (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/next-themes/dist/index.mjs" was ignored.
+src/story-book/ImageGallery/ImageGallery.tsx (1:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+src/story-book/ImageGallery/ImageGallery.tsx (1:0): Module level directives cause errors when bundled, "use client" in "src/story-book/ImageGallery/ImageGallery.tsx" was ignored.
+src/story-book/ContactFormBanner/ContactFormBanner.tsx (1:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+src/story-book/ContactFormBanner/ContactFormBanner.tsx (1:0): Module level directives cause errors when bundled, "use client" in "src/story-book/ContactFormBanner/ContactFormBanner.tsx" was ignored.
+src/story-book/TextHighlight/TextHighlight.tsx (1:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+src/story-book/TextHighlight/TextHighlight.tsx (1:0): Module level directives cause errors when bundled, "use client" in "src/story-book/TextHighlight/TextHighlight.tsx" was ignored.
+node_modules/@radix-ui/react-accordion/dist/index.mjs (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@radix-ui/react-accordion/dist/index.mjs" was ignored.
+node_modules/@radix-ui/react-collection/dist/index.mjs (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@radix-ui/react-collection/dist/index.mjs" was ignored.
+node_modules/@radix-ui/react-collapsible/dist/index.mjs (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@radix-ui/react-collapsible/dist/index.mjs" was ignored.
+[32m✓[39m 1195 modules transformed.
+[31mx[39m Build failed in 5.69s
+[38;2;241;97;97m=> Failed to build the preview[39m
+[31m[vite:load-fallback] Could not load .\src\components_codex/image/ImageWrapper (imported by src/story-book/ImageGallery/ImageGallery.tsx): ENOENT: no such file or directory, open '.\src\components_codex\image\ImageWrapper'[39m
+    at async open (node:internal/fs/promises:642:25)
+    at async Object.readFile (node:internal/fs/promises:1279:14)
+    at async Object.load (file:///C:/git-pramod-learning/PramodXMCloud/Pramod-xm-cloud-app/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:65357:25)
+    at async PluginDriver.hookFirstAndGetPlugin (file:///C:/git-pramod-learning/PramodXMCloud/Pramod-xm-cloud-app/node_modules/rollup/dist/es/shared/node-entry.js:22308:28)
+    at async file:///C:/git-pramod-learning/PramodXMCloud/Pramod-xm-cloud-app/node_modules/rollup/dist/es/shared/node-entry.js:21308:33
+    at async Queue.work (file:///C:/git-pramod-learning/PramodXMCloud/Pramod-xm-cloud-app/node_modules/rollup/dist/es/shared/node-entry.js:22536:32)
+node_modules/@radix-ui/react-presence/dist/index.mjs (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@radix-ui/react-presence/dist/index.mjs" was ignored.
+[?25l[2K[1G[36m?[39m [1mWould you like to help improve Storybook by sending anonymous crash reports?[22m [90m»[39m [90m(Y/n)[39m^C^C

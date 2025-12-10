@@ -1,0 +1,389 @@
+// ============================================================================
+// CWS THEME TOKENS (MULTI-BRAND SUPPORT)
+// ============================================================================
+// Generated from website design system (https://www.cws.com/en/workwear)
+// Source: /src/assets/styles/website/design_system/
+//
+// BRAND SWITCHING:
+// Set $BRAND variable before importing to switch brands:
+//   $BRAND: 'healthcare';
+//   @use '../../assets/styles/theme' as *;
+//
+// Available Brands: workwear, healthcare, hygiene, firesafety, clearroom, floorcare
+// Default Brand: workwear
+//
+// Import this file in component SCSS modules: @use '../../assets/styles/theme' as *;
+//
+// Pattern: CSS Variables with Sass fallbacks
+// Usage: color: var(--color-text, #{$color-text});
+// ============================================================================
+
+// ============================================================================
+// BRAND COLOR LOADING (Dynamic)
+// ============================================================================
+// Load brand-specific colors from brands/ directory
+// This allows different branches to use different brand colors
+
+@use 'brands' as brand;
+
+// ============================================================================
+// TYPOGRAPHY - FONT FAMILIES
+// ============================================================================
+// Source: fonts.json
+
+$font-primary: 'Suisse Intl', 'Helvetica Neue', Arial, sans-serif;
+$font-heading: 'suisse_intlbold', 'Suisse Intl', 'Helvetica Neue', Arial, sans-serif;
+$font-heading-semibold: 'suisse_intlsemibold', 'Suisse Intl', 'Helvetica Neue', Arial, sans-serif;
+$font-mono: 'Courier New', Courier, monospace;
+
+// Aliases for backward compatibility
+$font-body: $font-primary;
+$font-medium: $font-primary;
+$font-caps: $font-heading;
+
+// ============================================================================
+// COLOR TOKENS
+// ============================================================================
+// Source: colors.json (45 colors from website)
+
+// ============================================================================
+// CORE WEBSITE COLORS (Brand-Agnostic)
+// ============================================================================
+// These colors are consistent across all brands
+
+// CWS Corporate Brand Colors (Red - used across all brands)
+$color-brand-primary: #e3001b; // CWS primary red
+$color-brand-primary-dark: #d10039; // Primary dark (alias for destructive-hover)
+$color-brand-destructive: #eb0045; // Destructive actions, hover states
+$color-brand-destructive-hover: #d10039; // Destructive hover state
+
+// Text Colors
+$color-text: #121212; // Primary text
+$color-text-secondary: #545454; // Secondary text
+$color-text-tertiary: #757575; // Tertiary text
+$color-text-muted: #9e9e9e; // Muted text
+$color-text-inverse: #ffffff; // Text on dark backgrounds
+$color-text-link: #0066cc; // Link text
+$color-text-link-hover: #004999; // Link hover state
+
+// Background Colors
+$color-bg-primary: #ffffff; // Primary background
+$color-bg-secondary: #f8f8f8; // Secondary background
+$color-bg-muted: #f5f5f5; // Muted background
+$color-bg-dark: #1a1a1a; // Dark background
+
+// Border Colors
+$color-border: #121212; // Primary text // Default border
+$color-border-light: #f0f0f0; // Light border
+$color-border-dark: #d0d0d0; // Dark border
+
+// Neutral Scale (11 shades)
+$color-neutral-50: #fafafa;
+$color-neutral-100: #f5f5f5;
+$color-neutral-200: #e5e5e5;
+$color-neutral-300: #d4d4d4;
+$color-neutral-400: #a3a3a3;
+$color-neutral-500: #737373;
+$color-neutral-600: #525252;
+$color-neutral-700: #404040;
+$color-neutral-800: #262626;
+$color-neutral-900: #171717;
+$color-neutral-950: #0a0a0a;
+
+// Semantic Colors
+$color-success: #4caf50; // Success state
+$color-warning: #ffa000; // Warning state
+$color-error: #d32f2f; // Error state
+$color-info: #1976d2; // Info state
+
+// Overlay Colors
+$color-overlay-black-20: rgba(0, 0, 0, 0.2);
+$color-overlay-black-40: rgba(0, 0, 0, 0.4);
+$color-overlay-black-60: rgba(0, 0, 0, 0.6);
+$color-overlay-white-20: rgba(255, 255, 255, 0.2);
+$color-overlay-white-40: rgba(255, 255, 255, 0.4);
+$color-overlay-white-60: rgba(255, 255, 255, 0.6);
+
+// ============================================================================
+// BRAND-SPECIFIC COLORS (Dynamic - loaded from brands/)
+// ============================================================================
+// These colors change based on the active brand
+// Source: /src/assets/styles/brands/{brand-name}.scss
+
+// Accent Colors (derived from active brand)
+$color-accent-primary: brand.$brand-color-primary; // Brand primary color
+$color-accent-hover: brand.$brand-color-primary-dark; // Brand hover state
+$color-accent-soft: brand.$brand-color-primary-soft; // Brand soft (35% opacity)
+$color-accent-red: $color-brand-destructive; // Destructive accent (always red)
+
+// Additional functional colors (brand-aware)
+$color-bg-card: brand.$brand-color-primary-bg; // Card background with brand tint
+$color-shadow: rgba(0, 0, 0, 0.1); // Standard shadow color
+$color-focus-outline: rgba(227, 0, 27, 0.5); // Focus ring (brand red with opacity)
+
+// Brand color aliases (for backward compatibility)
+$color-brand-yellow: brand.$brand-color-primary; // Alias for brand primary
+$color-brand-yellow-light: brand.$brand-color-primary-light; // Alias for brand light
+
+// ============================================================================
+// LAYOUT TOKENS
+// ============================================================================
+// Source: spacing.json
+
+// Container Max Widths
+$container-sm: 640px;
+$container-md: 768px;
+$container-lg: 1024px;
+$container-xl: 1280px;
+$container-2xl: 1440px;
+
+// Content Max Widths
+$max-width-content: 768px;
+$max-width-prose: 65ch;
+
+// ============================================================================
+// SPACING TOKENS
+// ============================================================================
+// Source: spacing.json (Major Third scale, 4px base unit)
+
+$spacing-0: 0;
+$spacing-xs: 0.25rem; // 4px
+$spacing-sm: 0.5rem; // 8px
+$spacing-md: 1rem; // 16px
+$spacing-lg: 1.5rem; // 24px
+$spacing-xl: 2rem; // 32px
+$spacing-2xl: 2.5rem; // 40px
+$spacing-3xl: 3rem; // 48px
+$spacing-4xl: 4rem; // 64px
+$spacing-5xl: 5rem; // 80px
+
+// Gap Tokens (aliases for spacing)
+$gap-xs: $spacing-xs;
+$gap-sm: $spacing-sm;
+$gap-md: $spacing-md;
+$gap-lg: $spacing-lg;
+$gap-xl: $spacing-xl;
+$gap-2xl: $spacing-2xl;
+$gap-3xl: $spacing-3xl;
+$gap-small: $spacing-sm; // Backward compatibility
+$gap-medium: $spacing-md; // Backward compatibility
+
+// Container Padding (use spacing tokens)
+$container-padding-mobile: $spacing-md;
+$container-padding-tablet: $spacing-lg;
+$container-padding-desktop: $spacing-xl;
+
+// Grid Gutter (use spacing tokens)
+$grid-gutter-mobile: $spacing-md;
+$grid-gutter-tablet: $spacing-lg;
+$grid-gutter-desktop: $spacing-xl;
+
+// ============================================================================
+// TYPOGRAPHY TOKENS
+// ============================================================================
+// Source: fonts.json
+
+// Font Sizes (10 sizes from xs to 6xl)
+$font-size-xs: 0.75rem; // 12px
+$font-size-sm: 0.875rem; // 14px
+$font-size-base: 1rem; // 16px
+$font-size-lg: 1.125rem; // 18px
+$font-size-xl: 1.25rem; // 20px
+$font-size-2xl: 1.5rem; // 24px
+$font-size-3xl: 1.875rem; // 30px
+$font-size-4xl: 2.25rem; // 36px
+$font-size-5xl: 3rem; // 48px
+$font-size-6xl: 3.75rem; // 60px
+
+// Font Weights
+$font-weight-light: 300;
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+// Line Heights
+$line-height-tight: 1.2;
+$line-height-snug: 1.375;
+$line-height-normal: 1.5;
+$line-height-relaxed: 1.625;
+$line-height-loose: 2;
+
+// Letter Spacing
+$letter-spacing-tighter: -0.05em;
+$letter-spacing-tight: -0.025em;
+$letter-spacing-normal: 0;
+$letter-spacing-wide: 0.025em;
+$letter-spacing-wider: 0.05em;
+$letter-spacing-widest: 0.1em;
+
+// ============================================================================
+// SHADOW TOKENS
+// ============================================================================
+// Source: shadows.json
+
+$shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+$shadow-base:
+  0 1px 3px 0 rgba(0, 0, 0, 0.1),
+  0 1px 2px -1px rgba(0, 0, 0, 0.1);
+$shadow-md:
+  0 4px 6px -1px rgba(0, 0, 0, 0.1),
+  0 2px 4px -2px rgba(0, 0, 0, 0.1);
+$shadow-lg:
+  0 10px 15px -3px rgba(0, 0, 0, 0.1),
+  0 4px 6px -4px rgba(0, 0, 0, 0.1);
+$shadow-xl:
+  0 20px 25px -5px rgba(0, 0, 0, 0.1),
+  0 8px 10px -6px rgba(0, 0, 0, 0.1);
+$shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+$shadow-inner: inset 0 2px 4px 0 rgba(0, 0, 0, 0.05);
+$shadow-none: none;
+
+// Focus Ring
+$shadow-focus-ring: 0 0 0 3px rgba(227, 0, 27, 0.5);
+$shadow-focus-ring-offset: 0 0 0 2px white;
+
+// ============================================================================
+// BORDER RADIUS TOKENS
+// ============================================================================
+// Source: radius.json
+
+$radius-none: 0;
+$radius-sm: 0.125rem; // 2px
+$radius-base: 0.25rem; // 4px
+$radius-md: 0.375rem; // 6px
+$radius-lg: 0.5rem; // 8px
+$radius-xl: 0.75rem; // 12px
+$radius-2xl: 1rem; // 16px
+$radius-3xl: 1.5rem; // 24px
+$radius-full: 9999px;
+
+// Border Width
+$border-width-thin: 0.25px;
+$border-width-base: 1px;
+$border-width-medium: 2px;
+$border-width-thick: 4px;
+
+// ============================================================================
+// TRANSITION TOKENS
+// ============================================================================
+// Source: transitions.json
+
+// Durations
+$transition-fastest: 75ms;
+$transition-fast: 150ms;
+$transition-base: 200ms;
+$transition-slow: 300ms;
+$transition-slower: 500ms;
+$transition-slowest: 700ms;
+
+// Easing Functions
+$ease-linear: linear;
+$ease-in: cubic-bezier(0.42, 0, 1, 1);
+$ease-out: cubic-bezier(0, 0, 0.58, 1);
+$ease-in-out: cubic-bezier(0.42, 0, 0.58, 1);
+$ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+$ease-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+// Transition Aliases
+$transition-default: $transition-base;
+
+// ============================================================================
+// Z-INDEX SCALE
+// ============================================================================
+
+$z-index-base: 0;
+$z-index-dropdown: 1000;
+$z-index-sticky: 1020;
+$z-index-fixed: 1030;
+$z-index-modal-backdrop: 1040;
+$z-index-modal: 1050;
+$z-index-popover: 1060;
+$z-index-tooltip: 1070;
+$z-index-notification: 1080;
+
+// ============================================================================
+// BREAKPOINTS
+// ============================================================================
+
+$breakpoint-sm: 640px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 1024px;
+$breakpoint-xl: 1280px;
+$breakpoint-2xl: 1536px;
+
+// ============================================================================
+// COMPONENT-SPECIFIC TOKENS
+// ============================================================================
+
+// Buttons
+$button-padding-sm: 0.5rem 1rem;
+$button-padding-base: 0.75rem 1.5rem;
+$button-padding-lg: 1rem 2rem;
+$button-border-radius: $radius-lg; // 8px per website
+
+// Forms
+$input-border-width: $border-width-base;
+$input-focus-ring-width: 3px;
+$input-focus-ring-offset: 2px;
+$input-border-radius: $radius-base; // 4px per website
+
+// Cards
+$card-padding-sm: 1rem;
+$card-padding-base: 1.5rem;
+$card-padding-lg: 2rem;
+$card-border-radius: $radius-lg; // 8px per website
+$card-min-width: 25rem; // 400px
+$card-min-width-mobile: 20rem; // 320px
+
+// Component-Specific Dimensions
+$grid-min-height: 25rem; // 400px
+$icon-size: 4rem; // 64px
+$icon-size-mobile: 3.5rem; // 56px
+$logo-size: 5rem; // 80px
+$arrow-size: 3rem; // 48px
+$dot-size: 0.75rem; // 12px
+$item-max-width: 40rem; // 640px
+$form-max-width: 50rem; // 800px
+$panel-max-width: 400px;
+
+// Max Width Aliases
+$inner-max-width: 1200px;
+$max-width-full: 100%;
+$max-width-wide: 1920px;
+
+// Typography Component Sizes
+$eyebrow-size-mobile: 0.75rem;
+$eyebrow-size-desktop: 0.875rem;
+$title-size-mobile: 2rem;
+$title-size-desktop: 3rem;
+$content-size-mobile: 1rem;
+$content-size-desktop: 1.125rem;
+
+// Additional Color Tokens (for component compatibility)
+$color-text-subtle: $color-text-secondary; // Alias
+$color-text-dark: $color-bg-dark; // Dark text variant
+$color-cta-primary: $color-text-link; // CTA color
+$color-dot: rgba(18, 18, 18, 0.3); // Dot color
+$color-dot-inactive: $color-neutral-300; // Inactive dot
+$color-nav-bg: rgba(255, 255, 255, 0.95); // Nav background
+$color-overlay: rgba(0, 0, 0, 0.85); // Full overlay
+$color-hover-overlay: rgba(0, 0, 0, 0.05); // Hover overlay
+$color-active-overlay: rgba(0, 0, 0, 0.1); // Active overlay
+$color-disabled: $color-neutral-400; // Disabled state
+
+// Additional Shadow Tokens
+$shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.08); // Soft shadow for cards/panels
+$shadow-hard: 0 8px 24px rgba(0, 0, 0, 0.15); // Hard shadow for elevated elements
+
+// Section Padding (use spacing tokens)
+$section-padding-mobile: $spacing-lg $spacing-md;
+$section-padding-tablet: $spacing-xl $spacing-lg;
+$section-padding-desktop: $spacing-2xl $spacing-xl;
+
+// ============================================================================
+// NOTE: CSS CUSTOM PROPERTIES
+// ============================================================================
+// CSS variables (--color-*, --spacing-*, etc.) are defined in tokens.css
+// This file contains only Sass variables for use in SCSS modules via @use
+// ============================================================================

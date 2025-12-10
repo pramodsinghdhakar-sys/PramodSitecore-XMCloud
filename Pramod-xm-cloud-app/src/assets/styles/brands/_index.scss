@@ -1,0 +1,61 @@
+// ============================================================================
+// BRAND COLOR LOADER
+// ============================================================================
+// This file dynamically loads brand-specific colors based on the BRAND variable
+//
+// Usage:
+// 1. Set the $BRAND variable before importing theme:
+//    $BRAND: 'workwear' !default;
+//    @use 'styles/theme' as *;
+//
+// 2. Or use environment variable (recommended):
+//    Set VITE_BRAND=workwear in .env file
+//
+// Available Brands:
+// - workwear   (#F9E244 - Yellow)
+// - healthcare (#ACD800 - Green)
+// ============================================================================
+
+// Default brand (can be overridden)
+$BRAND: 'workwear' !default; // need to overrid wth npm script
+
+// Load brand-specific colors based on $BRAND variable
+@use 'workwear' as workwear-brand;
+@use 'healthcare' as healthcare-brand;
+
+// Select the active brand colors
+$brand-color-primary: if(
+  $BRAND == 'healthcare',
+  healthcare-brand.$brand-color-primary,
+  workwear-brand.$brand-color-primary
+) !default;
+
+$brand-color-primary-light: if(
+  $BRAND == 'healthcare',
+  healthcare-brand.$brand-color-primary-light,
+  workwear-brand.$brand-color-primary-light
+) !default;
+
+$brand-color-primary-dark: if(
+  $BRAND == 'healthcare',
+  healthcare-brand.$brand-color-primary-dark,
+  workwear-brand.$brand-color-primary-dark
+) !default;
+
+$brand-color-primary-soft: if(
+  $BRAND == 'healthcare',
+  healthcare-brand.$brand-color-primary-soft,
+  workwear-brand.$brand-color-primary-soft
+) !default;
+
+$brand-color-primary-bg: if(
+  $BRAND == 'healthcare',
+  healthcare-brand.$brand-color-primary-bg,
+  workwear-brand.$brand-color-primary-bg
+) !default;
+
+$brand-name: if(
+  $BRAND == 'healthcare',
+  healthcare-brand.$brand-name,
+  workwear-brand.$brand-name
+) !default;

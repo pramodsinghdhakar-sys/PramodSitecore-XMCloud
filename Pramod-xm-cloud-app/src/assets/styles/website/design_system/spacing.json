@@ -1,0 +1,74 @@
+{
+  "title": "CWS Workwear Spacing Tokens",
+  "description": "Spacing scale extracted from CWS Workwear layout patterns",
+  "spacing": {
+    "0": {
+      "value": "0",
+      "pixels": "0px"
+    },
+    "xs": {
+      "value": "0.25rem",
+      "pixels": "4px"
+    },
+    "sm": {
+      "value": "0.5rem",
+      "pixels": "8px"
+    },
+    "md": {
+      "value": "1rem",
+      "pixels": "16px"
+    },
+    "lg": {
+      "value": "1.5rem",
+      "pixels": "24px"
+    },
+    "xl": {
+      "value": "2rem",
+      "pixels": "32px"
+    },
+    "2xl": {
+      "value": "2.5rem",
+      "pixels": "40px"
+    },
+    "3xl": {
+      "value": "3rem",
+      "pixels": "48px"
+    },
+    "4xl": {
+      "value": "4rem",
+      "pixels": "64px"
+    },
+    "5xl": {
+      "value": "5rem",
+      "pixels": "80px"
+    }
+  },
+  "container": {
+    "maxWidths": {
+      "sm": "640px",
+      "md": "768px",
+      "lg": "1024px",
+      "xl": "1280px",
+      "2xl": "1440px"
+    },
+    "padding": {
+      "mobile": "1rem",
+      "tablet": "1.5rem",
+      "desktop": "2rem"
+    }
+  },
+  "grid": {
+    "columns": 12,
+    "gutter": {
+      "mobile": "1rem",
+      "tablet": "1.5rem",
+      "desktop": "2rem"
+    }
+  },
+  "metadata": {
+    "extractedFrom": "https://www.cws.com/en/workwear",
+    "baseUnit": "4px",
+    "scale": "Major Third (1.25)",
+    "totalSpacingValues": 11
+  }
+}

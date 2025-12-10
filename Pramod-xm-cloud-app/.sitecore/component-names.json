@@ -1,0 +1,15 @@
+{
+  "components": [
+    "Header",
+    "HeaderLogo",
+    "TopHeader",
+    "LanguageSelector",
+    "PartialDesignDynamicPlaceholder",
+    "HeroBanner",
+    "TextHighlight",
+    "HorizontalTeaser",
+    "ContactFormBanner",
+    "CertificatesSlider"
+  ]
+}
+

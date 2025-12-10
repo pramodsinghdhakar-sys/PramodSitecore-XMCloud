@@ -1,0 +1,273 @@
+$font-heading: 'suisse_intlbold', 'Suisse Intl', 'Helvetica Neue', Arial, sans-serif;
+$font-body: 'suisse_intlregular', 'Suisse Intl', 'Helvetica Neue', Arial, sans-serif;
+$font-caps: 'suisse_intlmedium', 'Suisse Intl', 'Helvetica Neue', Arial, sans-serif;
+
+$bg-default: #f9e244;
+$text-color: #121212;
+$eyebrow-color: #666666;
+
+// Typography scale
+$eyebrow-size-mobile: 0.75rem;
+$eyebrow-size-desktop: 0.875rem;
+$title-size-mobile: 2rem;
+$title-size-desktop: 3rem;
+$content-size-mobile: 1rem;
+$content-size-desktop: 1.125rem;
+
+// Spacing
+$section-padding-mobile: 24px 16px;
+$section-padding-tablet: 32px 20px;
+$section-padding-desktop: 40px 24px;
+$container-max-width: 1360px;
+$inner-max-width: 1200px;
+
+// Breakpoints
+$breakpoint-tablet: 768px;
+$breakpoint-desktop: 960px;
+
+.textHighlight {
+  width: 100%;
+  background-color: var(--text-highlight-bg, $bg-default);
+  padding: $section-padding-mobile;
+  font-family: $font-body;
+  color: $text-color;
+
+  @media (min-width: $breakpoint-tablet) {
+    padding: $section-padding-tablet;
+  }
+
+  @media (min-width: $breakpoint-desktop) {
+    padding: $section-padding-desktop;
+  }
+}
+
+.container {
+  width: 100%;
+  max-width: $container-max-width;
+  margin: 0 auto;
+}
+
+.inner {
+  max-width: $inner-max-width;
+  margin: 0 auto;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  @media (min-width: $breakpoint-tablet) {
+    gap: 24px;
+  }
+}
+
+.eyebrow {
+  font-family: $font-caps;
+  font-size: $eyebrow-size-mobile;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: $eyebrow-color;
+  margin: 0;
+
+  @media (min-width: $breakpoint-tablet) {
+    font-size: $eyebrow-size-desktop;
+  }
+}
+
+.title {
+  font-family: $font-heading;
+  font-size: $title-size-mobile;
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0;
+  color: #000;
+
+  @media (min-width: $breakpoint-tablet) {
+    font-size: $title-size-desktop;
+  }
+}
+
+.content {
+  font-family: $font-body;
+  font-size: $content-size-mobile;
+  line-height: 1.6;
+  color: $text-color;
+  margin: 0;
+
+  // mobile: stacked
+  display: block;
+
+  // split into two columns matching website (from tablet and up)
+  @media (min-width: $breakpoint-tablet) {
+    display: grid;
+    grid-template-columns: minmax(10ch, 1fr) 1fr; // very narrow left column
+    column-gap: 0; // remove gap so right column sits flush
+    align-items: start;
+  }
+
+  @media (min-width: $breakpoint-tablet) {
+    font-size: $content-size-desktop;
+  }
+
+  p {
+    margin: 0 0 16px;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  // Left column headline block like website
+  > h3 {
+    font-family: $font-heading;
+    font-weight: 800;
+    margin: 0 0 16px;
+    display: block;
+    color: $text-color;
+    background: transparent;
+    padding: 0;
+    line-height: 1.2;
+    box-decoration-break: initial;
+    -webkit-box-decoration-break: initial;
+    max-width: 20ch; // allow right column to start even earlier
+
+    @media (min-width: $breakpoint-desktop) {
+      grid-column: 1;
+    }
+  }
+
+  // Everything except the first headline goes to right column on desktop
+  > *:not(h3) {
+    @media (min-width: $breakpoint-desktop) {
+      grid-column: 2;
+    }
+  }
+
+  // New wrappers used to force split layout from the component
+  .left {
+    @media (min-width: $breakpoint-tablet) {
+      grid-column: 1;
+    }
+  }
+
+  .right {
+    @media (min-width: $breakpoint-tablet) {
+      grid-column: 2;
+      align-self: start;
+    }
+
+    // Typography in right column (match website smaller copy size)
+    font-family: $font-body;
+    font-size: 1rem; // bumped slightly for readability
+    line-height: 1.45;
+    color: $text-color;
+
+    p {
+      margin: 0 0 10px;
+    }
+
+    strong {
+      display: block;
+      font-family: $font-heading;
+      font-weight: 700;
+      margin: 0 0 6px;
+    }
+  }
+
+  // If content is wrapped (e.g. <div class="text">...</div>), flatten wrapper into grid
+  @media (min-width: $breakpoint-tablet) {
+    // Flatten CMS wrapper
+    > :global(.text) {
+      display: contents;
+    }
+
+    // Left headline inside wrapper
+    > :global(.text) > h3:first-of-type {
+      grid-column: 1;
+    }
+
+    // Other nodes inside wrapper -> right
+    > :global(.text) > *:not(h3:first-of-type) {
+      grid-column: 2;
+    }
+
+    // Description container -> right
+    > :global(.field) {
+      grid-column: 2;
+    }
+
+    // Fallback: if there's no h3, place the first node left and others right
+    > :first-child {
+      grid-column: 1;
+    }
+    > :not(:first-child) {
+      grid-column: 2;
+    }
+
+    // If everything is wrapped in a single unknown wrapper (e.g., a CMS div), flatten it
+    > div:only-child,
+    > *:only-child {
+      display: contents;
+    }
+  }
+
+  // Typography for the left column headline
+  .left h3 {
+    font-family: $font-heading;
+    font-weight: 800;
+    line-height: 1.2;
+    margin: 0 0 16px;
+    color: #000;
+    font-size: 2rem;
+    @media (min-width: $breakpoint-tablet) {
+      font-size: 2.5rem;
+    }
+    @media (min-width: $breakpoint-desktop) {
+      font-size: 3rem;
+    }
+  }
+
+  strong,
+  b {
+    font-family: $font-heading;
+    font-weight: 700;
+  }
+
+  em,
+  i {
+    font-style: italic;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: underline;
+    transition: opacity 0.2s ease;
+
+    &:hover {
+      opacity: 0.7;
+    }
+  }
+
+  ul,
+  ol {
+    margin: 16px 0;
+    padding-left: 24px;
+    text-align: left;
+
+    li {
+      margin-bottom: 8px;
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+  }
+
+  ul {
+    list-style-type: disc;
+  }
+
+  ol {
+    list-style-type: decimal;
+  }
+}

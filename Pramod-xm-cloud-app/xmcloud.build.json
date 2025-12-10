@@ -1,0 +1,12 @@
+{
+  "renderingHosts": {
+    "workwear": {
+      "path": ".",
+      "nodeVersion": "20.15.1",
+      "enabled": true,
+      "type": "sxa",
+      "buildCommand": "build",
+      "runCommand": "start"
+    }
+  }
+}

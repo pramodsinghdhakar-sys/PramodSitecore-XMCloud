@@ -1,0 +1,222 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CWS Workwear Color Tokens",
+  "description": "Extracted color palette from CWS Workwear website with semantic mapping",
+  "colors": {
+    "brand": {
+      "primary": {
+        "value": "#E3001B",
+        "type": "color",
+        "description": "CWS primary brand red"
+      },
+      "destructive": {
+        "value": "#EB0045",
+        "type": "color",
+        "description": "Destructive action color / hover states"
+      },
+      "destructive-hover": {
+        "value": "#D10039",
+        "type": "color",
+        "description": "Destructive hover state"
+      },
+      "yellow": {
+        "value": "#F9E244",
+        "type": "color",
+        "description": "CWS Workwear brand yellow"
+      },
+      "yellow-light": {
+        "value": "#FFF9CC",
+        "type": "color",
+        "description": "Light yellow variant"
+      }
+    },
+    "text": {
+      "primary": {
+        "value": "#121212",
+        "type": "color",
+        "description": "Primary text color"
+      },
+      "secondary": {
+        "value": "#545454",
+        "type": "color",
+        "description": "Secondary text color"
+      },
+      "tertiary": {
+        "value": "#757575",
+        "type": "color",
+        "description": "Tertiary text color"
+      },
+      "muted": {
+        "value": "#9E9E9E",
+        "type": "color",
+        "description": "Muted text color"
+      },
+      "inverse": {
+        "value": "#FFFFFF",
+        "type": "color",
+        "description": "Inverse text color (on dark backgrounds)"
+      },
+      "link": {
+        "value": "#0066CC",
+        "type": "color",
+        "description": "Link text color"
+      },
+      "link-hover": {
+        "value": "#004999",
+        "type": "color",
+        "description": "Link hover state"
+      }
+    },
+    "background": {
+      "primary": {
+        "value": "#FFFFFF",
+        "type": "color",
+        "description": "Primary background"
+      },
+      "secondary": {
+        "value": "#F8F8F8",
+        "type": "color",
+        "description": "Secondary background"
+      },
+      "muted": {
+        "value": "#F5F5F5",
+        "type": "color",
+        "description": "Muted background"
+      },
+      "dark": {
+        "value": "#1A1A1A",
+        "type": "color",
+        "description": "Dark background"
+      }
+    },
+    "border": {
+      "default": {
+        "value": "#E0E0E0",
+        "type": "color",
+        "description": "Default border color"
+      },
+      "light": {
+        "value": "#F0F0F0",
+        "type": "color",
+        "description": "Light border"
+      },
+      "dark": {
+        "value": "#D0D0D0",
+        "type": "color",
+        "description": "Dark border"
+      }
+    },
+    "neutral": {
+      "50": {
+        "value": "#FAFAFA",
+        "type": "color"
+      },
+      "100": {
+        "value": "#F5F5F5",
+        "type": "color"
+      },
+      "200": {
+        "value": "#E5E5E5",
+        "type": "color"
+      },
+      "300": {
+        "value": "#D4D4D4",
+        "type": "color"
+      },
+      "400": {
+        "value": "#A3A3A3",
+        "type": "color"
+      },
+      "500": {
+        "value": "#737373",
+        "type": "color"
+      },
+      "600": {
+        "value": "#525252",
+        "type": "color"
+      },
+      "700": {
+        "value": "#404040",
+        "type": "color"
+      },
+      "800": {
+        "value": "#262626",
+        "type": "color"
+      },
+      "900": {
+        "value": "#171717",
+        "type": "color"
+      },
+      "950": {
+        "value": "#0A0A0A",
+        "type": "color"
+      }
+    },
+    "semantic": {
+      "success": {
+        "value": "#4CAF50",
+        "type": "color",
+        "description": "Success state"
+      },
+      "warning": {
+        "value": "#FFA000",
+        "type": "color",
+        "description": "Warning state"
+      },
+      "error": {
+        "value": "#D32F2F",
+        "type": "color",
+        "description": "Error state"
+      },
+      "info": {
+        "value": "#1976D2",
+        "type": "color",
+        "description": "Info state"
+      }
+    },
+    "overlay": {
+      "black-20": {
+        "value": "rgba(0, 0, 0, 0.2)",
+        "type": "color",
+        "description": "20% black overlay"
+      },
+      "black-40": {
+        "value": "rgba(0, 0, 0, 0.4)",
+        "type": "color",
+        "description": "40% black overlay"
+      },
+      "black-60": {
+        "value": "rgba(0, 0, 0, 0.6)",
+        "type": "color",
+        "description": "60% black overlay"
+      },
+      "white-20": {
+        "value": "rgba(255, 255, 255, 0.2)",
+        "type": "color",
+        "description": "20% white overlay"
+      },
+      "white-40": {
+        "value": "rgba(255, 255, 255, 0.4)",
+        "type": "color",
+        "description": "40% white overlay"
+      },
+      "white-60": {
+        "value": "rgba(255, 255, 255, 0.6)",
+        "type": "color",
+        "description": "60% white overlay"
+      }
+    }
+  },
+  "metadata": {
+    "extractedFrom": "https://www.cws.com/en/workwear",
+    "extractionDate": "2025-11-14",
+    "totalColors": 45,
+    "dominantColors": [
+      "#E3001B",
+      "#F9E244",
+      "#121212",
+      "#FFFFFF",
+      "#F5F5F5"
+    ]
+  }
+}

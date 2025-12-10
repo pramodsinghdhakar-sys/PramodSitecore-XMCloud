@@ -1,0 +1,114 @@
+{
+  "title": "CWS Workwear Typography Tokens",
+  "description": "Font families, weights, and sizes extracted from CWS Workwear website",
+  "fonts": {
+    "families": {
+      "primary": {
+        "family": "'Suisse Intl', 'Helvetica Neue', Arial, sans-serif",
+        "weights": ["300", "400", "500", "600", "700"],
+        "variable": false,
+        "fallback": "sans-serif",
+        "description": "Primary brand font used for headings and body"
+      },
+      "heading": {
+        "family": "'suisse_intlbold', 'Suisse Intl', 'Helvetica Neue', Arial, sans-serif",
+        "weights": ["700"],
+        "variable": false,
+        "fallback": "sans-serif",
+        "description": "Bold variant for headings"
+      },
+      "mono": {
+        "family": "'Courier New', Courier, monospace",
+        "weights": ["400"],
+        "variable": false,
+        "fallback": "monospace",
+        "description": "Monospace font for code"
+      }
+    },
+    "sizes": {
+      "xs": {
+        "value": "0.75rem",
+        "pixels": "12px",
+        "lineHeight": "1rem"
+      },
+      "sm": {
+        "value": "0.875rem",
+        "pixels": "14px",
+        "lineHeight": "1.25rem"
+      },
+      "base": {
+        "value": "1rem",
+        "pixels": "16px",
+        "lineHeight": "1.5rem"
+      },
+      "lg": {
+        "value": "1.125rem",
+        "pixels": "18px",
+        "lineHeight": "1.75rem"
+      },
+      "xl": {
+        "value": "1.25rem",
+        "pixels": "20px",
+        "lineHeight": "1.75rem"
+      },
+      "2xl": {
+        "value": "1.5rem",
+        "pixels": "24px",
+        "lineHeight": "2rem"
+      },
+      "3xl": {
+        "value": "1.875rem",
+        "pixels": "30px",
+        "lineHeight": "2.25rem"
+      },
+      "4xl": {
+        "value": "2.25rem",
+        "pixels": "36px",
+        "lineHeight": "2.5rem"
+      },
+      "5xl": {
+        "value": "3rem",
+        "pixels": "48px",
+        "lineHeight": "1"
+      },
+      "6xl": {
+        "value": "3.75rem",
+        "pixels": "60px",
+        "lineHeight": "1"
+      }
+    },
+    "weights": {
+      "light": 300,
+      "normal": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700
+    },
+    "lineHeights": {
+      "tight": 1.2,
+      "snug": 1.375,
+      "normal": 1.5,
+      "relaxed": 1.625,
+      "loose": 2
+    },
+    "letterSpacing": {
+      "tighter": "-0.05em",
+      "tight": "-0.025em",
+      "normal": "0",
+      "wide": "0.025em",
+      "wider": "0.05em",
+      "widest": "0.1em"
+    }
+  },
+  "metadata": {
+    "extractedFrom": "https://www.cws.com/en/workwear",
+    "primaryFontFiles": [
+      "suisse_intl-regular.woff2",
+      "suisse_intl-medium.woff2",
+      "suisse_intl-semibold.woff2",
+      "suisse_intl-bold.woff2"
+    ],
+    "fontFormats": ["woff2", "woff", "ttf"],
+    "totalFontFamilies": 3
+  }
+}

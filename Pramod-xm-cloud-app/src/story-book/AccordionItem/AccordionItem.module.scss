@@ -1,0 +1,133 @@
+@use '../../assets/styles/theme' as *;
+
+// AccordionItem - Tailwind-first + Sass tokens
+// Keep structural layout - only update colors/fonts to theme tokens
+
+
+.item {
+  background-color: var(--color-accent-primary, #{$color-accent-primary});
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  overflow: visible;
+}
+
+.header {
+  display: flex;
+}
+
+.trigger {
+  all: unset;
+  align-items: center;
+  color: var(--color-text, #{$color-text});
+  cursor: pointer;
+  display: flex;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem;
+  width: 100%;
+  transition: color 0.2s ease;
+
+  &:hover {
+    color: var(--color-text, #{$color-text});
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--color-text, #{$color-text});
+    outline-offset: 2px;
+  }
+}
+
+.question {
+  flex: 1;
+  font-family: $font-heading;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.icon {
+  align-items: center;
+  display: inline-flex;
+  flex-shrink: 0;
+  height: 24px;
+  justify-content: center;
+  width: 24px;
+  color: var(--color-text, #{$color-text});
+  transition: transform 0.2s ease;
+
+  svg {
+    height: 18px;
+    width: 18px;
+  }
+}
+
+.trigger[data-open='true'] .icon {
+  color: var(--color-text, #{$color-text});
+  transform: rotate(180deg);
+}
+
+.panel {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition:
+    max-height 0.3s ease,
+    opacity 0.25s ease;
+}
+
+.panelOpen {
+  max-height: 1200px;
+  opacity: 1;
+}
+
+.panelInner {
+  display: grid;
+  gap: 1rem;
+  padding: 0 1.5rem 1.5rem;
+}
+
+.answer {
+  color: var(--color-text, #{$color-text});
+  font-size: 1rem;
+  line-height: 1.65;
+  border-bottom: 2px solid var(--color-border, #{$color-border});
+  font-family: $font-body;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+
+  :global(p) {
+    margin: 0 0 1rem;
+  }
+
+  :global(p:last-child) {
+    margin-bottom: 0;
+  }
+
+  :global(a) {
+    color: var(--color-text, #{$color-text});
+    font-weight: 600;
+    text-decoration: underline;
+  }
+
+  :global(ul),
+  :global(ol) {
+    margin: 0 0 1rem;
+    padding-left: 1.25rem;
+  }
+}
+
+.supportLink {
+  color: var(--color-link, #{$color-cta-primary});
+  display: inline-flex;
+  font-weight: 600;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--color-link, #{$color-cta-primary});
+    outline-offset: 2px;
+  }
+}

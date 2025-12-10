@@ -1,0 +1,136 @@
+{
+  "title": "CWS Workwear Transition Tokens",
+  "description": "Animation and transition values extracted from CWS Workwear components",
+  "transitions": {
+    "duration": {
+      "fastest": {
+        "value": "75ms",
+        "description": "Fastest transition for micro-interactions"
+      },
+      "fast": {
+        "value": "150ms",
+        "description": "Fast transition for immediate feedback"
+      },
+      "base": {
+        "value": "200ms",
+        "description": "Base transition duration"
+      },
+      "slow": {
+        "value": "300ms",
+        "description": "Slow transition for emphasis"
+      },
+      "slower": {
+        "value": "500ms",
+        "description": "Slower transition for complex animations"
+      },
+      "slowest": {
+        "value": "700ms",
+        "description": "Slowest transition for major state changes"
+      }
+    },
+    "easing": {
+      "linear": {
+        "value": "linear",
+        "curve": "cubic-bezier(0, 0, 1, 1)"
+      },
+      "ease": {
+        "value": "ease",
+        "curve": "cubic-bezier(0.25, 0.1, 0.25, 1)"
+      },
+      "easeIn": {
+        "value": "ease-in",
+        "curve": "cubic-bezier(0.42, 0, 1, 1)"
+      },
+      "easeOut": {
+        "value": "ease-out",
+        "curve": "cubic-bezier(0, 0, 0.58, 1)"
+      },
+      "easeInOut": {
+        "value": "ease-in-out",
+        "curve": "cubic-bezier(0.42, 0, 0.58, 1)"
+      },
+      "smooth": {
+        "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "description": "Smooth easing for most transitions"
+      },
+      "bounce": {
+        "value": "cubic-bezier(0.68, -0.55, 0.265, 1.55)",
+        "description": "Bouncy easing for playful animations"
+      }
+    },
+    "properties": {
+      "all": {
+        "value": "all",
+        "duration": "200ms",
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "description": "Transition all properties (use sparingly)"
+      },
+      "colors": {
+        "value": "background-color, border-color, color, fill, stroke",
+        "duration": "200ms",
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "description": "Color transitions"
+      },
+      "opacity": {
+        "value": "opacity",
+        "duration": "200ms",
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "description": "Opacity transitions"
+      },
+      "shadow": {
+        "value": "box-shadow",
+        "duration": "200ms",
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "description": "Shadow transitions"
+      },
+      "transform": {
+        "value": "transform",
+        "duration": "200ms",
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "description": "Transform transitions"
+      }
+    }
+  },
+  "animations": {
+    "fadeIn": {
+      "keyframes": "fadeIn",
+      "duration": "300ms",
+      "easing": "ease-in",
+      "fillMode": "forwards"
+    },
+    "fadeOut": {
+      "keyframes": "fadeOut",
+      "duration": "300ms",
+      "easing": "ease-out",
+      "fillMode": "forwards"
+    },
+    "slideDown": {
+      "keyframes": "slideDown",
+      "duration": "200ms",
+      "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "fillMode": "forwards",
+      "description": "Used for dropdowns and menus"
+    },
+    "slideIn": {
+      "keyframes": "slideIn",
+      "duration": "300ms",
+      "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "fillMode": "forwards",
+      "description": "Used for mobile menus"
+    },
+    "bounce": {
+      "keyframes": "bounce",
+      "duration": "1000ms",
+      "easing": "ease-in-out",
+      "iteration": "infinite",
+      "description": "Bouncing animation for scroll indicators"
+    }
+  },
+  "metadata": {
+    "extractedFrom": "https://www.cws.com/en/workwear",
+    "defaultDuration": "200ms",
+    "defaultEasing": "cubic-bezier(0.4, 0, 0.2, 1)",
+    "totalTransitions": 20,
+    "performanceNote": "Always prefer specific properties over 'all' for better performance"
+  }
+}

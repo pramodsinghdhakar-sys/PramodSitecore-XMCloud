@@ -1,0 +1,62 @@
+{
+  "title": "CWS Workwear Border Radius Tokens",
+  "description": "Border radius values extracted from CWS Workwear components",
+  "radius": {
+    "none": {
+      "value": "0",
+      "pixels": "0px",
+      "description": "No border radius"
+    },
+    "sm": {
+      "value": "0.125rem",
+      "pixels": "2px",
+      "description": "Small radius for subtle rounding"
+    },
+    "base": {
+      "value": "0.25rem",
+      "pixels": "4px",
+      "description": "Base border radius"
+    },
+    "md": {
+      "value": "0.375rem",
+      "pixels": "6px",
+      "description": "Medium radius"
+    },
+    "lg": {
+      "value": "0.5rem",
+      "pixels": "8px",
+      "description": "Large radius for cards"
+    },
+    "xl": {
+      "value": "0.75rem",
+      "pixels": "12px",
+      "description": "Extra large radius"
+    },
+    "2xl": {
+      "value": "1rem",
+      "pixels": "16px",
+      "description": "Very large radius"
+    },
+    "3xl": {
+      "value": "1.5rem",
+      "pixels": "24px",
+      "description": "Extra extra large radius"
+    },
+    "full": {
+      "value": "9999px",
+      "pixels": "9999px",
+      "description": "Full circle/pill shape"
+    }
+  },
+  "borderWidth": {
+    "thin": "0.25px",
+    "base": "1px",
+    "medium": "2px",
+    "thick": "4px"
+  },
+  "metadata": {
+    "extractedFrom": "https://www.cws.com/en/workwear",
+    "totalRadiusValues": 9,
+    "commonUsage": ["Buttons (8px)", "Cards (8px)", "Inputs (4px)", "Pills (full)"]
+  }
+}

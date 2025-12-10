@@ -1,0 +1,17 @@
+@use '../../assets/styles/theme' as *;
+
+// SimpleHeading - Tailwind-first + Sass tokens
+
+.simpleHeading {
+  color: var(--color-text, #{$color-text});
+  font-family: $font-heading;
+
+  blockquote {
+    color: var(--color-text, #{$color-text});
+  }
+}
+
+.heading {
+  font-family: $font-heading;
+  color: inherit;
+}

@@ -1,0 +1,86 @@
+@use '../../assets/styles/theme' as *;
+
+// Downloads - Tailwind-first + Sass tokens for theme colors only
+
+.downloads {
+  background-color: var(--color-accent-primary, #{$color-accent-primary});
+  color: var(--color-text, #{$color-text});
+}
+
+.title {
+  margin: 0;
+  font-family: $font-heading;
+  font-size: clamp(1.75rem, 1.5rem + 1vw, 2.5rem);
+  font-weight: 700;
+  color: var(--color-text, #{$color-text});
+}
+
+.item {
+  border-bottom: 1px solid var(--color-text, #{$color-text});
+  width: 100%;
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.itemTextLink {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.25rem;
+  color: var(--color-text, #{$color-text});
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+
+  &:hover {
+    opacity: 0.8;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--color-focus-outline, #{$color-focus-outline});
+    outline-offset: 2px;
+  }
+}
+
+.itemName {
+  font-family: $font-heading;
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--color-text, #{$color-text});
+}
+
+.itemMetaInline {
+  font-family: $font-body;
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--color-text, #{$color-text});
+}
+
+.itemAction {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  background-color: var(--color-accent-primary, #{$color-accent-primary});
+  border-radius: var(--radius-lg, #{$radius-lg});
+  text-decoration: none;
+  transition: transform 0.2s ease;
+
+  &:hover {
+    transform: scale(1.05);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--color-focus-outline, #{$color-focus-outline});
+    outline-offset: 2px;
+  }
+}
+
+.downloadIcon {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: var(--color-text, #{$color-text});
+  stroke-width: 2.5;
+}
